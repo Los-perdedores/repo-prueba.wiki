@@ -1,7 +1,6 @@
 [Home](Home)
 
 
-1. Información
-[Información](Contactame)
+1.[Información](Contactame)
 
 ## FOOTER
